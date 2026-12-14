@@ -1,4 +1,4 @@
-# HACK FLY 32 (3 inch fpv drone using esp32 s3)
+# HACK FLY 32 (3 inch fpv drone using esp32 s3 yay!)
 
 A compact 3-inch 3D printed FPV drone designed for efficiency, stability, and extended flight time. This project features a custom-built flight controller, ExpressLRS (ELRS) communication, and GPS support, all running on Betaflight firmware.
 
@@ -8,19 +8,11 @@ A compact 3-inch 3D printed FPV drone designed for efficiency, stability, and ex
 ![Size](https://img.shields.io/badge/3inch-2~3S-cyan)
 
 
-<img width="1410" height="2000" alt="FLY (2)" src="https://github.com/user-attachments/assets/8fe996cf-87c0-423a-bcde-c8881e185944" />
-
-
-
-**[Zine link](/docs/ZINE/HACK%20FLY%20ZINE.pdf)**
-
-
-
 
 ⚠️ Disclaimer
 The use and operation of this drone may require licenses in certain countries. This project is experimental and provided without any guarantee of safety or reliability and it's under the [CERN Open Hardware Licence version 2-Strongly reciprocal ](/license), and the firmware ESP-FLY is under the MIT license.
 
-USE AT YOUR OWN RISK.
+USE AT YOUR OWN RISK. idk lol 
 
 
 
@@ -75,10 +67,7 @@ For flashing the latest Betaflight to the Flight controller visit rtlopez/esp-fc
 ## Requirements
 
 ## Hardware:
-
-* Seeed Studio Xiao ESP32 S3(https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html)
-* 1104 4300kv motor (or XIN 1404 4600KV, I used those!) x4 (https://shop.iflight.com/index.php?route=product/product&product_id=3382)
-* 2-3S micro 8A ESC (or my custom PCB!) x4 (https://s.click.aliexpress.com/e/_c4ShBcjr)
+CHECK THE BOM???
 > [!IMPORTANT]
 > **If you also want build your own 4in1 esc**, Visit this repo- **https://github.com/minhazislamnafi/Nano-2-3s-AM32-ESC**.
 * Gemfan 3018 bi-blade × 2 pair (https://s.click.aliexpress.com/e/_c34qvZlJ)
@@ -89,21 +78,16 @@ For flashing the latest Betaflight to the Flight controller visit rtlopez/esp-fc
 
 **Components:**
 
-* Mpu6050M QFN-24 (https://s.click.aliexpress.com/e/_c2JBpdQt)
-* 0402 10uH inductor (https://s.click.aliexpress.com/e/_c3vbFmHj)
-* Some 0603 size Resistors and capacitors [**Checkout Bill of material**](/Flight%20Controller/PCB/BOM_HACK_FLY_V1.2_2026-04-11.csv)
-(https://a.aliexpress.com/_c3XHJm1T)
-* 0805 size red & green led ×2
-(https://s.click.aliexpress.com/e/_c3fRfz0V)
+LOOK AT THE BOM???
 
 ## For detailed parts list and prices follow [BOM](docs/Bill%20of%20material/BOM.md) ##
 
 
 ## PCB
 
-Use JLCPCB if you're in ASIA or PCBWAY if you're in America. Also, find what manufacturer is better for you. 
-If you just want to get Flight controller PCB then use this [**GERBER file**](/Flight%20Controller/PCB/Gerber_HACK_FLY_PCB_V1.2_2026-04-11.zip). Download it and place order.
-Or if you just want to build your own PCB, then follow this [**Schematic**](/Flight%20Controller/PCB/Schematic_HACK_FLY_2026-04-11.svg).
+Use JLCPCB if you're in ASIA or PCBWAY if you're in America idk lol?? So, find what manufacturer is better for you. 
+If you just want to get to the point and order it the controller PCB then use this [**GERBER file**](/Flight%20Controller/PCB/Gerber_HACK_FLY_PCB_V1.2_2026-04-11.zip). Download it and place the order!!!
+Or if you just want to build your own PCB, then follow this [**Schematic**](/
 <img width="1756" height="806" alt="fc 2 bg2" src="https://github.com/user-attachments/assets/cd0f46fc-6132-4cc7-8963-48be5573cfbb" />
 
 
@@ -113,13 +97,13 @@ Or if you just want to build your own PCB, then follow this [**Schematic**](/Fli
 
 <img width="1714" height="1288" alt="1000042196-Photoroom" src="https://github.com/user-attachments/assets/9dcc5148-e2e2-4c12-8ab7-5aa16fd57add" />
 
-## Full Onshape CAD [link](https://cad.onshape.com/documents/91570ca427478f6ae70e01eb/w/492acaa76972d9ee5b32506f/e/992fe092f0691e5ff67f2b14?renderMode=0&uiState=69eeb3fd4989f512fbb6f874)/[Full assembly](https://cad.onshape.com/documents/91570ca427478f6ae70e01eb/w/492acaa76972d9ee5b32506f/e/0d19368f0521a092eb10a81c?renderMode=0&uiState=69feb6588dc385fd419da8b7)
+## Full Onshape CAD [link](https://cad.onshape.com/documents/5a29fdbb8309506ccd916330/w/d550e17b8735e477bf2d245b/e/ccdf3ef357b62652c287078d?renderMode=0&uiState=6b205de8c025c3e7ad9f01e1)/[Full assembly](https://cad.onshape.com/documents/5a29fdbb8309506ccd916330/w/d550e17b8735e477bf2d245b/e/ccdf3ef357b62652c287078d?renderMode=0&uiState=6b205de8c025c3e7ad9f01e1)
 
 To print all the parts for the HACK FLY frame, please **USE**
 
 **PETG or ABS** - [Top plate](/Drone%20Frame/Top%20Plate/Top%20plate.stl), [Bottom plate](/Drone%20Frame/Bottom%20plate).(**better to use PETG-CF**)
 
-**TPU** - [Camera mount](/Drone%20Frame/Camera%20Mount/Camera%20mount%20right.stl), [GPS mount](/Drone%20Frame/GPS%20mount/GPS%20mount.stl), [VTXantena mount](/Drone%20Frame/Vtx%20antena%20mount/Antenna%20mount.stl).
+**TPU** - [Camera mount](/Drone%20Frame/Camera%20Mount/Camera%20mount%20right.stl), [GPS mount](/Drone%20Frame/GPS%20mount/GPS%20mount.stl), [VTXantena mount](/Drone%20Frame/Vtx%20antena%20mount/Antenna%20mount.stl).YAYA!
 
 
 
